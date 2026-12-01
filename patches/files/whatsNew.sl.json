@@ -5144,5 +5144,439 @@
       "Popravki po celotnem pregledu",
       "Pregled celotnega programa je našel nekaj napak, ki so zdaj popravljene:\n\n– Ctrl+F v 3D pogledu spet odpre iskanje brskalnika.\n– Home v pogledu zgodovine ne ponastavi več kamere.\n– Če se jedro CAD zruši, se znova zažene, namesto da pokaže zavajajoče sporočilo.\n– »Lid« in »Mold« po napaki ne obvisita več.\n– Na zelo nizkih zaslonih gumbi premaknjenih orodnih oken ostanejo dosegljivi.\n– Sledenje podrobni sliki ne ustavi strani za več sekund.\n– Dolga upognjena cev se zdaj preveri po vsej dolžini, ali se sama križa.\n– Arduino UNO in MEGA: digitalne priključne letve so zdaj pravilno poimenovane.\n– Zaskočni spoj ostane v svoji velikosti tudi pri velikih vrednostih, plošča pa pove, kdaj je bila vrednost zmanjšana.\n– Okno za risanje vaze spusti referenčno fotografijo, ko se zapre.\n– Gridfinity predal s previsom se ne prikaže več brez previsa ali njegovega posnetja.\n– Gridfinity osnovne plošče s sestavljanko GridFlock nimajo več napačnih robov v mreži, na primer v datoteki STL."
     ]
+  ],
+  "1.180.0": [
+    [
+      "Ustnica: razdeli cev in jo sestavi",
+      "Razdelitev ima nov konektor, ustnico. Namenjena je votlim delom, kot sta dolga cev ali flavta, ki ne gredo na ploščo tiskalnika.\n\nObroč okrog odprtine stoji na eni polovici in gre v drugo. Notranjost ostane gladka. Nastaviš globino, širino in zračnost; pri širini 0 jo layerling izbere glede na steno."
+    ],
+    [
+      "3MF naravnost v projektno mapo",
+      "V Chromu in Edgeu prvi izvoz 3MF za načrt zdaj vpraša, kam shraniti, enako kot STL. Datoteka gre naravnost v projektno mapo namesto v Prenose.\n\nNaslednji izvozi 3MF pišejo spet vanjo, »Shrani kot« v oknu za izvoz pa izbere drugo. Raje prenos kot prej? V nastavitvah vklopi »Save STL and 3MF as a download«. Firefox in Safari prenašata kot običajno."
+    ],
+    [
+      "Mreža skice: temnejše črte v lastni barvi",
+      "V skici je bilo včasih težko ločiti temnejše črte mreže od finih. Zdaj jim v nastavitvah pod Videz lahko daš svojo barvo. »Sketch like work area« jo vzame s seboj."
+    ],
+    [
+      "Skica: nobena črta ne izgine neopaženo",
+      "Kjer so se v skici stikale tri ali več črt, je po Finish lahko kakšna preprosto manjkala.\n\nZdaj layerling ne zgradi ničesar, če obris ni jasen, točke obkroži rdeče in pove, kaj storiti. Kjer ostanejo posamezne črte, sporočilo pove, koliko jih ni v telesu. Točka, povlečena na sosedo, prav tako ne konča več z napako."
+    ],
+    [
+      "Ukrivljeno besedilo: okvir okrog črk",
+      "Okvir ukrivljenega besedila se zdaj prilega črkam, ne celemu krogu. Ime na velikem loku je imelo ogromen okvir in layerling je rekel, da ne gre na tiskalnik.\n\nMere, ročaji, poravnava in preverjanje prostornine tiska zdaj veljajo za natisnjeno. Za napis okrog diska ali obroča položi besedilo nanj in v njegovih nastavitvah klikni »Centre on the round body«: krog je potem točno na sredini telesa. Starejši načrti se odprejo z manjšim okvirom; črke ostanejo, kjer so bile."
+    ],
+    [
+      "Torus brez luknje in odmik za vsak torus",
+      "Cev torusa je zdaj lahko debela kot cela zunanja velikost. Čez polovico se luknja zapre, zgoraj in spodaj ostane vdolbinica, čisto na koncu pa postane krogla.\n\nOdmik zdaj deluje na torusu pri vsaki razdalji."
+    ],
+    [
+      "Spremenjena imenska oznaka ohrani velikost pri združevanju",
+      "Če si imensko oznako povlekel v drugo obliko in jo nato združil z luknjami za magnete, so črke skočile nazaj na stare razmere in oznaka je nenadoma dobila druge mere.\n\nZdaj ostane, kot jo vidiš. Ungroup vrne oznako z besedilom za urejanje."
+    ],
+    [
+      "Združene luknje ostanejo okrogle, ko se del podaljša",
+      "Pri »Keep holes and small parts« so luknje še vedno postale ovalne, če so bile združene znotraj dela in je ta skupina segala čez skoraj ves del. Pravilo zdaj velja tudi znotraj takih skupin."
+    ],
+    [
+      "Zasukano in zaobljeno: razdružitev pusti vse na mestu",
+      "Ko si zaobljeno skupino zasukal in jo nato še enkrat zaobljil, so se nekateri deli ob razdružitvi vrnili nezasukani in stisnjeni. Zdaj vsak del ostane zasukan, kjer je bil."
+    ],
+    [
+      "Zaobljitve: tri v vogalu spet delujejo",
+      "Zaobljitev roba združene škatle skupaj z njenimi navpičnimi robovi je bila zavrnjena z »gaps in its surface«, tudi pri majhni velikosti. To spet deluje.\n\nPri pravi vrzeli sporočilo predlaga drugo velikost ali manj robov in poimenuje gumb, ki najde največjo velikost, ki še gre."
+    ],
+    [
+      "Merjenje na prerezu: druga točka ostane",
+      "Dvojni klik na drugo točko je takoj začel naslednjo meritev in številka se ni pokazala. Zdaj šteje kot en klik.\n\nTočke se pobrišejo, ko zapustiš Measure, pobriše pa jih tudi gumb s košem ob številki. Prilepljanje deluje tudi bolje, ko gledaš prerez poševno."
+    ],
+    [
+      "»Select other« pokaže, katera oblika je luknja",
+      "Kadar oblike ležijo ena na drugi, »Select other« v meniju z desnim klikom našteje vsako pod kazalcem. Luknja je imela tam piko svoje barve in je bila videti kot njeno telo.\n\nZdaj ima progasto piko iz seznama predmetov, vsaka vrstica pa na desni pove, ali je polno telo ali luknja."
+    ]
+  ],
+  "1.180.1": [
+    [
+      "Novo: pogosta vprašanja",
+      "Vodnik ima novo poglavje z 41 kratkimi odgovori na to, kar ljudje najpogosteje sprašujejo: shranjevanje in varnostne kopije, veliki modeli in pomnilnik, zaobljitve, UI, tisk in izvoz. Poglavje je v vseh 18 jezikih vodnika.\n\nVsak odgovor ima nekaj stavkov in vodi do celotne razlage. Poglavje najdeš na začetni strani, v nogi in na vrhu vodnika.\n\nKo layerling pokaže sporočilo, ki ima tam odgovor, na primer »no storage space left« ali zaobljitev, ki ne gre, »Read more« odpre odgovor."
+    ],
+    [
+      "Besedilo na hrbtni strani se samo prilagodi oznaki",
+      "Besedilo na hrbtni strani imenskih in ikonskih oznak se je zlahka odrezalo. Zdaj se najprej premakne gor ali dol. Če to ne zadošča, se črke pomanjšajo do 2,5 mm, kartica pa pove, pri kateri višini.\n\nNastavljena višina črk je zdaj največja. Odrezano je samo besedilo, ki ne gre niti pri 2,5 mm. Starejša ikonska oznaka se spremeni, ko jo urediš."
+    ],
+    [
+      "Središči pogled tukaj",
+      "Desni klik v 3D pogledu zdaj ponuja »Centre the view here«. Mesto pod kazalcem se premakne v sredino, kot in razdalja ostaneta, pogled pa se potem vrti okrog te točke. Tako lahko približaš prav tam.\n\nDeluje na površini telesa in na delovni ravnini. Pomožna oblika za središčenje ni več potrebna."
+    ]
+  ],
+  "1.181.0": [
+    [
+      "UI potrebuje veliko manj žetonov",
+      "Gradnja z UI v layerlingu zdaj porabi veliko manj žetonov:\n– Vodnik za UI je skrčen na to, kar potrebuje.\n– UI poišče nastavitve oblike samo, ko jih potrebuje. Opisi vseh orodij skupaj so zato za več kot tretjino manjši.\n\nKoliko prihraniš, je odvisno od tvojega UI programa.\n\nLokalno kopijo posodobi kot običajno in znova zaženi UI program, da naloži nova orodja."
+    ],
+    [
+      "Barve kot filamenti",
+      "Pri izvozu 3MF okno zdaj našteje barve pod »Colours and filaments«, oštevilčene tako, kot jih slicer spremeni v filamente 1, 2, 3 … Če se barve pri tisku zamenjajo, vidiš, kateri filament potrebuje katera številka.\n\nDve barvi, ki sta si skoraj enaki, še vedno postaneta dva filamenta. Okno ju pokaže, »Make them one« pa obema da isto barvo."
+    ],
+    [
+      "STEP: torus je zdaj vključen",
+      "Torus je v datoteki STEP manjkal. Zdaj se izvozi kot natančno telo, tudi zasukan, dvignjen ali povečan oziroma pomanjšan z odmikom, prav tako torus, katerega cev je širša od obroča.\n\nTorus, ki ga višina stisne ali raztegne, je mreža in še vedno ostane zunaj."
+    ],
+    [
+      "Prilepi sem",
+      "Desni klik v 3D pogledu zdaj ponuja »Paste here«, Ctrl+Shift+V pa prilepi tja, kjer je kazalec nad pogledom. Deli pridejo skupaj s sredino na to mesto in stojijo na delovni ravnini.\n\nCtrl+V še vedno postavi vsak del malo ob mesto, kjer je bil."
+    ],
+    [
+      "Barvanje: osnovne barve kar v oknu",
+      "Okno Paint je ponujalo samo barve tvojega načrta. Pod njimi ima zdaj osnovne barve, enake kot na barvni kartici oblike."
+    ],
+    [
+      "Lastovičji rep: smer določiš sam",
+      "Pri Split ima lastovičji rep zdaj stikalo »Automatic direction«. Na začetku je vklopljeno: jeziček teče po dolžini, kjer se prilega, in počez, kjer ne.\n\nČe ga izklopiš, velja drsnik »Direction« in 0 res pomeni po dolžini. Prej je 0 pomenila tudi samodejno."
+    ],
+    [
+      "Alt+Enter ohrani sredino tudi navzgor in navzdol",
+      "Vtipkana velikost, potrjena z Alt+Enter, je rasla okrog sredine samo vstran. Spodnji rob je ostal, zato se je luknja na boku dvigovala, ko je postajala širša. Zdaj sredina ostane v vseh treh smereh, tudi v poljih za velikost v lastnostih."
+    ],
+    [
+      "Središčenje ploskev: vogal ne združi dveh ploskev",
+      "Dve ploskvi v isti ravnini, ki sta se stikali v enem vogalu, sta šteli za eno, zato je del pristal med njima. Zdaj štejeta za eno samo, kjer imata skupno stranico."
+    ],
+    [
+      "Merilni trak: ni več črt čez pogled",
+      "Ko je del meritve ležal za kamero pri močnem približanju, je risal dolge zrcalne črte čez pogled. Zdaj se nariše samo, kar je pred kamero."
+    ],
+    [
+      "Zaprto telo ostane zaprto",
+      "Simplify mesh je lahko mestoma prepognil zaprto telo: dva trikotnika drug na drugem, rob med štirimi trikotniki. Odmik, Hollow in druga orodja so ga potem zavrnila kot odprtega. Te pregibe zdaj odstrani.\n\nMreža s trikotniki brez površine ne pade več z »Assertion failed« pri številu tik pod polnim. Če števila še vedno ni mogoče izračunati, plošča to pove namesto da ostane pri »working…«, prazno polje pa obdrži svojo številko."
+    ]
+  ],
+  "1.182.0": [
+    [
+      "Nova tekstura površine: Topografska",
+      "V »Surface texture« je nov vzorec »Topographic« po plastnicah zemljevida. Pri »Contour lines« so črte dvignjene, na strmem terenu blizu skupaj, na položnem daleč narazen. Pri »Terraces« leži sama zemlja v stopnicah.\n\nNastaviš razmik in širino črt, drugo število pod Arrangement pa da drugo pokrajino. Okrog skodelice se črte zaprejo brez šiva."
+    ],
+    [
+      "Nova tekstura površine: Opaž",
+      "Za modelne hiše so poleg opeke in lesenega ogrodja zdaj deske, ležeče ali stoječe. Nastaviš širino deske, prekrivanje, širino spoja in globino: 100 % prekrivanje da opaž kot pri hlodovini, 0 % ravne deske s špranjo.\n\nLežeče deske se začnejo spodaj na telesu. Pri stoječih lahko spoj pade blizu vogala."
+    ],
+    [
+      "Vijačni pokrov: telo poravnano s kapo",
+      "Vijačni pokrov ima novo stikalo »Body flush with the cap«. Telo se pod kapo razširi na širino kape, do svojega vznožja, tako da se oba zaprejo poravnano.\n\nZaobljeno ali ožje vznožje se zapolni. Ne gre skupaj z vrvico."
+    ],
+    [
+      "Drsni zapah: drsnik pride v tir",
+      "Izboklina, ki drži drsnik, je stala čez vhod v tir. Zdaj je majhna izboklina nad in pod režo, drsnik pa se preko njiju zaskoči.\n\nV obstoječem načrtu pokrov naredi znova."
+    ],
+    [
+      "Hollow: pregrade z zaobljeno stranjo odprto",
+      "Pri zaobljeni škatli, prerezani na dva dela, z zaobljeno stranjo zgoraj, je Dividers včasih javil, da sme biti odprt samo vrh, čeprav je bil. Telo se zdaj vsakič izdolbe enako."
+    ],
+    [
+      "Novo: skica iz obrisa",
+      "Ob »Sketch from face« je zdaj »Sketch from outline«: izberi enega ali več predmetov in klikni. Njihov celoten obris, gledan naravnost na delovno ravnino, postane nova skica na njej, z luknjami, ki gredo skozi.\n\nNa plošči je to obris od zgoraj. Za pogled s strani najprej postavi delovno ravnino na stransko ploskev."
+    ],
+    [
+      "Skica: ničelni črti rdeče in zeleno",
+      "V skici sta imeli ničelni črti barvo mreže in sta se v njej zlahka izgubili. Zdaj sta rdeča (X) in zelena (Y) kot na delovni ravnini, dokler je v nastavitvah vklopljeno »Axis arrows«."
+    ],
+    [
+      "Prerez: zgoraj in spodaj",
+      "Ob položaju v prerezu sta dva nova gumba: »Top« postavi ravnino tik pod vrh izbire, »Bottom« tik nad njeno dno, ali celotnega načrta, če ni izbrano nič. Tako lahko merjenje na robu ne potrebuje vlečenja drsnikov.\n\nNa X in Y se glasita »Max« in »Min«."
+    ],
+    [
+      "Vrstica pogleda: dlje v enem stolpcu",
+      "Ko so merilna orodja v svoji vrstici, je vrstica pogleda krajša in zdaj ostane v enem stolpcu tudi v nižjem oknu. Pri srednjih in velikih kontrolnikih tudi ne štrli več spodaj."
+    ],
+    [
+      "Ustrezno polje na desni dobi okvir",
+      "Pokaži na ročaj ali številko na obliki, jo povleci ali vanjo vtipkaj, in ustrezno polje v lastnostih na desni dobi oranžen okvir: višina za ročaj na vrhu, dolžina in širina za vogal, Z za puščico dviga, obrat za ukrivljeno puščico. Tako takoj vidiš, katero vrednost spreminjaš.\n\nKo primeš ročaj, se plošča pomakne do polja."
+    ],
+    [
+      "Lastne mreže za pripenjanje v tvojem vrstnem redu",
+      "Svoje mreže za pripenjanje v nastavitvah zdaj lahko razvrstiš: povleci eno za ročaj pred njo ali jo premakni s puščicami ob njej. »Sort by size« jih vse naenkrat postavi od majhnih k velikim.\n\nMeni za pripenjanje jih našteje v tem vrstnem redu, za standardnimi koraki kot doslej."
+    ],
+    [
+      "Merilni trak: premeri ostanejo, ko se luknja spremeni",
+      "Sprememba premera luknje v skupini je z njih odstranila meritve premera. Zdaj se taka meritev premakne na nov rob in pokaže novo vrednost, dokler sredina ostane na mestu. Tudi Undo jo vrne."
+    ],
+    [
+      "Žep za magnet: skriti partner ostane, kjer je",
+      "Če je bil del, ki se sreča s ploskvijo, skrit, ga je izdelava žepov vzela iz skritih predmetov in pokazala samo njegovo luknjo. Zdaj dobi svoj žep in ostane skrit. V že prizadetem načrtu ga Ungroup na preostali luknji vrne."
+    ],
+    [
+      "Dve ploskvi, ki se dotikata v vogalu, ostaneta dve",
+      "Dva trikotnika v isti ravnini, ki se srečata samo v enem vogalu, sta se pod kazalcem osvetlila skupaj in bila ena ploskev za orodje Face in vzorec lukenj.\n\nZdaj se ploskev konča tam, kjer se samo v vogalu dotika druge. Ploskev iz enega trikotnika, kot je konec klina, zdaj deluje tudi v teh orodjih."
+    ],
+    [
+      "Večbarvno: poravnani deli obdržijo barve",
+      "Kjer sta dva dela skupine ležala poravnano drug na drugem, na primer dva diska iz SVG, je v Multicolor ena barva stekla v drugo z ravnim robom.\n\nZdaj vsak del obdrži svojo barvo na svoji podlagi. Kjer se prekrivata, velja višji del v seznamu Objects. Izvoz 3MF ju pobarva enako."
+    ],
+    [
+      "Kopija na tvojem računalniku: kako se posodablja",
+      "Če layerling teče kot kopija na tvojem računalniku, obvestilo o posodobitvi na začetni strani zdaj pove, kako se posodobi: zapri okno »layerling server« in znova zaženi layerling s bližnjico. Nič ni treba prenašati."
+    ]
+  ],
+  "1.182.1": [
+    [
+      "Veliki načrti: hitrejši, lažji in zanesljivejše shranjeni",
+      "Načrti z velikimi uvoženimi mrežami in dolgo zgodovino potrebujejo manj pomnilnika, se hitreje odprejo in se zanesljiveje shranijo. Številke so merjene na hitrem računalniku:\n\n– Odpiranje načrta s 100 koraki zgodovine, natančnim telesom (3 MB) in sliko (2 MB): 0,8 namesto 5,7 sekunde, 16 namesto 887 MB pomnilnika.\n– Pogled zgodovine po podvojitvi mreže z milijon trikotniki: korak traja pod 1 milisekundo namesto 2 sekund.\n– Preverjanje, ali mreža z milijon trikotniki gre na okroglo gradbeno ploščo: 41 namesto 644 milisekund.\n– Obdelava robov na mreži s 300.000 trikotniki: shranjevanje prejšnjega stanja pod 1 namesto 436 milisekund.\n– Shranjevanje polne zgodovine (100 korakov, 300 teles): 130 namesto 215 milisekund.\n– Uvoz STL in 3MF: mreža zavzame samo polovico pomnilnika, 21 namesto 41 MB za 300.000 trikotnikov.\n– Izvoz 3MF in OBJ: 600 MB manj pomnilnika na vrhuncu za milijon trikotnikov, datoteka je enaka.\n– Mreže, ki se ne rišejo več, in načrti, ki niso več odprti, vrnejo pomnilnik.\n\nShranjevanje je tudi zanesljivejše:\n\n– Rdeče obvestilo »This design is not saved« ima zdaj gumb »Delete history«. Zanj ti ni treba odpirati pogleda zgodovine.\n– Načrti na strežniku in samodejni posnetki se shranijo z manj koraki zgodovine, kadar so s celotno zgodovino preveliki. Doslej je tam shranjevanje znova in znova odpovedalo.\n– Kadar je ogromna mreža samo v starejših korakih, ker si jo medtem poenostavil, se načrt shrani brez teh korakov. Kadar je ena sama mreža prevelika sama po sebi, to sporočilo zdaj pove."
+    ]
+  ],
+  "1.183.0": [
+    [
+      "Katerikoli dve barvi v eno",
+      "Pod »Colours and filaments« v izvozu 3MF zdaj »Two colours as one« omogoča izbiro barve, ki odide, in tiste, v katero se spremeni. Vsako telo, del in poteza barvanja v prvi barvi potem prevzame drugo, slicer pa potrebuje en filament manj.\n\nTo pomaga tudi, kadar si skoraj povsod prebarval neko barvo in je nekaj ostalih pik še vedno postalo svoj filament. Ctrl+Z to vrne."
+    ],
+    [
+      "Klik na ročaj odpre njegovo polje",
+      "Klikni ročaj na vrhu, na strani ali puščico X ali Y brez vlečenja in kazalec stoji v ustreznem polju na desni z že izbrano številko. Puščici ↑ in ↓ nato spreminjata vrednost korak za korakom, s Shift, Ctrl ali Alt v drugih korakih, kot s kolescem miške. Tako je natančno prilagajanje mere preprosto.\n\nEsc ali klik v pogledu vrne tipke obliki. Vogal, puščica dviga in ukrivljene puščice pri kliku še vedno odprejo številko na obliki."
+    ],
+    [
+      "Stretch najprej pokaže rezultat",
+      "V načinu Stretch pri Split zdaj vidiš, kaj nastane, preden klikneš: takoj ko vtipkaš ali povlečeš dolžino, črtkan obris na strani puščice pokaže, kam pride premaknjena stran. Trenutek kasneje se raztegnjeni del pokaže prosojno čez izvirnik.\n\nTako lahko preveriš dolžino, preden pritisneš Stretch."
+    ],
+    [
+      "Lastovičji repi brez podpor",
+      "Pri razdelitvi z lastovičjim repom in vklopljeni Automatic direction zdaj jeziki na stoječi prerezni ploskvi tečejo pokonci, kjer treba pomanjšani. Če so tekli počez po stoječi ploskvi, so štrleli vstran in potrebovali podpore.\n\nNa ležeči prerezni ploskvi se nič ne spremeni."
+    ],
+    [
+      "Odložišče in zgodovina spredaj v skici",
+      "V skici sta Clipboard in History zdaj na začetku traku, na istem mestu kot v 3D urejevalniku. Če si ju v nastavitvah premaknil za Shapes v 3D traku, ostaneta v skici za Select."
+    ],
+    [
+      "Merilna vrstica ostane v enem stolpcu",
+      "Pri merilnih orodjih v svoji vrstici je ta vrstica od 1.182.0 pri nizkem pogledu šla v dva stolpca skupaj z vrstico pogleda. Zdaj spet ostane v enem."
+    ],
+    [
+      "Gumbi merilnega traku ostanejo, kamor jih daš",
+      "Če si gumbe merilnega traku povlekel stran od mesta in nato premaknil merilno vrstico ali vrstico pogleda, so šli z njima in lahko zdrsnili čez rob pogleda, kot da jih ni. Zdaj ostanejo. Enako velja za kotomer in prerez."
+    ],
+    [
+      "Premikanje čisto gor pri zaobljevanju ali posnetju",
+      "Ko sta bila odprta Fillet edges ali Chamfer edges, je bilo pri visokem telesu pogled mogoče premakniti samo do približno 120 mm nad ploščo, višje robove pa si dosegel samo pomanjšano. Zdaj pogled spet doseže najvišje telo, kot brez orodja."
+    ]
+  ],
+  "1.184.0": [
+    [
+      "Split: na več enako dolgih kosov naenkrat",
+      "V plošči Split »Pieces« določi, na koliko delov se reže, od 2 do 10. Ravnine potem stojijo enakomerno razporejene po celotni izbiri: 4 na škatli visoki 100 mm da štiri kose po 25 mm.\n\nVse ravnine so vidne v pogledu, vsak rez dobi konektorje, ki si jih nastavil, kosi pa se imenujejo po telesu, na primer »Škatla (1/4)« do »Škatla (4/4)«. En Undo vrne vse."
+    ],
+    [
+      "Gridfinity: vleci stene znotraj razdeljenega predelka",
+      "Stene med deli razdeljenega predelka imajo zdaj ročaje v pogledu, kot pregrade koša. Povleci ročaj in stena se premika v korakih po 0,5 mm, z Alt po 0,1 mm, deli pa pokažejo svoje velikosti, ko so dovolj veliki; Esc steno vrne.\n\nNastavi novo število pod Split across ali Split deep in stene v tej smeri so spet enakomerno razporejene."
+    ],
+    [
+      "Gridfinity: plošče spoji na polovičnih celicah",
+      "Pri vklopljenih polovičnih celicah je stran osnovne plošče z natanko 21 mm odmika zapolnjena z vrsto polovičnih celic vse do roba plošče. Pri vklopljenih »Swallowtail« ali »Clip notches« ta stran zdaj dobi tudi njune žepe in zareze, na sredinah celic mreže, kot stran brez odmika.\n\nTako se spoji z navadno ploščo ali drugo tako stranjo. Stran z več odmika gleda proti steni predala in je nima, kot doslej."
+    ],
+    [
+      "Oznake: lastna pisava za hrbtno stran",
+      "Pod »Font of the back« lahko izbereš lastno pisavo za hrbtno stran imenske ali ikonske oznake. Imenska oznaka ostane pri »Same as the front«, dokler ne izbereš druge. Navadna pisava pomaga tam, kjer pisana pisava naredi e-poštni naslov preširok.\n\nEna sama vrstica zdaj ostane točno na sredini in se pomanjša, kjer tam ne gre. Dve ali več vrstic se premakne gor ali dol kot doslej."
+    ],
+    [
+      "Načrti z UTF-16 SVG se spet odprejo",
+      "Nekateri programi, med njimi CorelDRAW, shranijo datoteke SVG v UTF-16. Načrt, ki je hranil tako datoteko, se ni dalo več odpreti in je javil, da datoteka ni veljaven SVG, iz datoteke .lyl, iz brskalnika in iz varnostne kopije.\n\nPodatki niso bili izgubljeni: prizadeti načrti in datoteke se zdaj spet odprejo, takšni kot so."
+    ],
+    [
+      "Slediljene slike spet pridejo kot skicirna telesa",
+      "Ko so se obrisi slediljene slike križali za las, je SVG prišel kot mreža, brez nastavitev polnila in brez Make layers. Takšni obrisi se zdaj razpletejo in spet dobiš skicirno telo. Kadar SVG še vedno pride kot mreža, ti urejevalnik to pove."
+    ],
+    [
+      "Ročaji valja uokvirijo njegov premer",
+      "Oranžnega okvirja okrog polja, ki ga ročaj spreminja, na valju, vazi in okrogli cevi ni bilo, na telesih, zasukanih za prave kote, pa je stal na napačnem polju. Zdaj je vedno na vrednosti, ki jo ročaj spreminja."
+    ]
+  ],
+  "1.185.0": [
+    [
+      "Imenska oznaka: nastavi končno širino v mm",
+      "Kartica imenske oznake ima zdaj »Finished width«, kot ikonska oznaka: najširša točka oznake brez ušesca za obesek. Vtipkaj širino in črke postanejo večje ali manjše, dokler oznaka ni tako široka. Nižje vidiš končno velikost z ušescem.\n\nUkrivljeno, raztegnjeno in obrnjeno besedilo takega polja nima."
+    ],
+    [
+      "Vzorec lukenj: poglobitev na drugi strani stene",
+      "Skoznje luknje s poglobitvijo ali vrtino imajo zdaj pod globino »Countersink on the far side«. Luknje ostanejo, kjer jih postavi zunanja ploskev, glava vijaka pa sedi na notranji strani stene.\n\nTo pomaga pri škatli, ki je privijačena pod mizo od znotraj: vzorca ti ni več treba postaviti na manjšo notranjo ploskev ali ga zrcaliti ročno. Luknje gredo samo skozi to eno steno."
+    ],
+    [
+      "layerling v malajščini",
+      "Vmesnik zdaj obstaja tudi v malajščini (Bahasa Melayu). Jezik izberi zgoraj desno. Nekatera novejša besedila in vodnik so tam še v angleščini."
+    ],
+    [
+      "Velika zgodovina: opomba z gumbom do korakov",
+      "Ko zgodovina načrta zraste zelo (od približno 200 MB), se počasi shranjuje in Safari včasih znova naloži stran. Doslej ti nič ni povedalo, zakaj.\n\nOpomba se zdaj pojavi enkrat na načrt in pove, kako velika je zgodovina. »Show steps« odpre seznam, kjer lahko izbrišeš največje korake ali vso zgodovino. Zgodovina zraste zaradi nekaj korakov, ki naredijo novo mrežo, kot je tekstura površine, ne zaradi števila."
+    ],
+    [
+      "Obnova velike varnostne kopije na iPadu",
+      "Obnova velike varnostne kopije se je na iPadu ustavila pri približno 75 % z belo stranjo, nato pa pregled ni pokazal nobenega načrta.\n\nVsak načrt se zdaj pokaže na svoji kartici takoj, ko je shranjen. Če je obnova prekinjena, se vse do tedaj ohrani, drugi zagon pa prinese samo ostalo. Potrebuje tudi veliko manj pomnilnika: s 30 načrti (133 MB) 0,3 GB namesto 1,2 GB."
+    ],
+    [
+      "Velike mreže: previsi skoraj 2-krat hitrejši, stran ostane prosta",
+      "Previsi, preverjanje tiska in prostornina velike mreže se izračunajo skoraj 2-krat hitreje in potrebujejo veliko manj pomnilnika: 1,7 namesto 3,1 sekunde za milijon trikotnikov in okoli 500 MB manj.\n\nPri vklopljenem Show overhangs se črta pod pogledom zdaj računa v ozadju. Stran ostane medtem uporabna, tudi pri zelo velikih telesih.\n\nMold: dodatek, mešalno razmerje, cena in gostota spremenijo samo mešalni list in težo. Številke zdaj sledijo takoj, model pa se zanje ne gradi znova."
+    ],
+    [
+      "Orodja za robove in rezi: do 9-krat hitrejša, manj pomnilnika",
+      "Jedro CAD je novo (occt-wasm 5.21.0). Orodja za robove ga zdaj neposredno vprašajo, katere ploskve se srečajo na robu in kateremu delu skupine pripada. To je približno 9-krat hitreje kot prej (0,8 namesto 7,3 milisekunde na plošči s 576 luknjami), dva roba pa ne moreta biti več zamenjana.\n\nPredogled med zaobljevanjem ali posnetjem enega telesa pošlje svojo mrežo enkrat namesto dvakrat (okoli 4,6 MB manj pri 200.000 trikotnikih). Pri združevanju z luknjami preverjanje, kateri trikotniki ležijo znotraj luknje, teče skoraj 4-krat hitreje."
+    ],
+    [
+      "Predogled roba in veliki rezi: preverjanje do 10-krat hitrejše",
+      "Po vsakem predogledu med zaobljevanjem ali posnetjem in po vsakem skicirnem telesu layerling preveri, ali mreži manjka ploskev. To je zdaj približno 10-krat hitreje: 0,03 namesto 0,33 sekunde za 200.000 trikotnikov.\n\nPri velikih rezih in skupinah uvozov se odprti robovi štejejo 10-krat hitreje: 0,11 namesto 1,07 sekunde za 300.000 trikotnikov.\n\nTekstura površine tudi hitreje pripravi velika telesa, vaza, zobnik, vzmet in navoj pa se senčijo malo hitreje."
+    ],
+    [
+      "Načrt s poškodovano skico se spet odpre",
+      "V skici z zaklenjenim obrisom je bilo mogoče narediti črto, ki ji je manjkala začetna točka. Načrt se je tako shranil in se potem ni dal odpreti (»segment with a missing point reference«).\n\nTakšne črte ni več mogoče narediti, načrt, ki jo že ima, pa se spet odpre. Črta je izpuščena; nikoli ni nič narisala."
+    ],
+    [
+      "Jasnejša sporočila za orodja robov in teksture",
+      "Kadar je mreža oblike premajhna za orodja robov, sporočilo zdaj to pove namesto samo »change the measures a little«. Pomaga majhna sprememba mer ali manj podrobnosti.\n\nOpomba na telesu s teksturo površine zdaj poimenuje teksturo. Prej je pisalo »Fillet, Chamfer or Hollow«, čeprav telo ni imelo nobenega od njih."
+    ],
+    [
+      "Vstavljanje s strežnika: seznam ostane uporaben",
+      "Če je pridobitev ali vstavljanje načrta s strežnika spodletelo, je seznam ostal zaklenjen. Zdaj lahko poskusiš takoj znova."
+    ]
+  ],
+  "1.186.0": [
+    [
+      "Velika telesa: veliko korakov se odziva hitreje",
+      "Predvsem za telesa z zelo veliko trikotniki smo posamezne korake dela naredili hitrejše. Layerling zaradi tega kot celota ni toliko hitrejši, a na teh mestih čakaš občutno manj. Rezultati so enaki.\n\n– Merjenje v prerezu: ravnina prereza se premika gladko (0,02 namesto 0,9 sekunde na korak pri 120.000 trikotnikih).\n– Vaza z vzorcem slike: prva gradnja je do 20-krat hitrejša (0,4 namesto 8 sekund za lastno sliko v osnutni kakovosti).\n– Preverjanje plasti polne plošče: do 11-krat hitrejše (0,5 namesto 4,8 sekunde z 36 deli).\n– Mold, matrica kot relief: skoraj 5-krat hitrejša s 5 mm materiala (1,1 namesto 5,3 sekunde).\n– Risba: vsak pogled je pripravljen dobrih 3-krat hitreje (0,17 namesto 0,57 sekunde pri 200.000 trikotnikih).\n\nPrihranki so tudi pri SVG in DXF, barvanju, izvozu, zaobljitvah, teksturi površine, vzorcu lukenj, kotomeru, Simplify mesh, Make exact in poševnih stojalih. Layerling tudi prej vrne pomnilnik."
+    ],
+    [
+      "Osnovne barve za vsako plast",
+      "Klik na barvni kvadrat plasti zdaj odpre osnovne barve tik pod njim. Za svojo barvo tam izberi »Custom«. Hvala plazmabokor."
+    ],
+    [
+      "Zvezda: ohrani razmerja",
+      "Zvezda ima zdaj pod Višino »Keep proportions« kot druge oblike. Ko je vklopljeno, vtipkana zunanja mera s seboj vzame višino, notranjo mero in zaobljitve konic, kot to naredi vlečenje okvirja."
+    ],
+    [
+      "Malajščina: napačne oznake popravljene",
+      "V malajščini so imela številna orodja napačne oznake, med njimi Copy, Delete in Group. Popravljene so in vmesnik je zdaj v malajščini popoln. Hvala pintar3d."
+    ],
+    [
+      "Tekstura površine: ena, ki ji je pošel čas, ne blokira naslednje",
+      "Ko se je tekstura površine po dveh minutah vdala, je v ozadju delala naprej. Vsaka naslednja tekstura je čakala za njo in se tudi vdala, dokler nisi znova naložil strani. Zataknjena se zdaj konča, naslednja tekstura pa se začne takoj.\n\nPreverjanje tiska in model sta tudi lahko v redkih primerih spregledala tanko steno ali spodrez. To je popravljeno."
+    ],
+    [
+      "Projektna mapa: pisavo imena je mogoče spremeniti",
+      "Preimenovanje projekta v projektni mapi iz »box« v »Box« je v Windows, macOS in na omrežnih diskih vedno spodletelo z obvestilom, da ga nekdo drug spreminja. To zdaj deluje.\n\nPoleg tega:\n– Načrt, izbrisan takoj po izhodu iz urejevalnika, je lahko ob naslednjem obisku spet bil na začetni strani. Zdaj ostane izbrisan.\n– Flexi joints, orodje Face in Support rib so po neuspehu ostali na »working«. Zdaj povedo, kaj je šlo narobe, in jih je mogoče spet uporabiti."
+    ],
+    [
+      "Začetna stran: ni več sivih slik načrtov",
+      "Kartica načrta je občasno po izhodu iz urejevalnika kazala samo sivo ploskev namesto modela. Slika je bila posneta v trenutku, ko je bil urejevalnik že skrit. Zdaj se takrat nobena slika ne naredi in kartica obdrži tisto, ki jo je imela. Že siva kartica spet pokaže model, ko načrt odpreš in zapustiš."
+    ],
+    [
+      "Undo po ponovnem odprtju vodi nazaj do osnovne plošče",
+      "Po delu na ploskvi ali dvignjeni ravnini in shranjevanju ali ponovnem odpiranju načrta Undo ni več vodil nazaj do osnovne plošče: prejšnji koraki so prevzeli novo delovno ravnino. Zdaj vsak korak obdrži ravnino, na kateri je bil narejen. Že shranjeni načrti ostanejo v starih korakih nespremenjeni."
+    ],
+    [
+      "Gridfinity: velikosti predelkov stran od puščic",
+      "Velikost predelka na sredini koša je ležala pod puščicami za premikanje. Velikost, ki bi jo puščice pokrile, se zdaj premakne gor ali dol znotraj predelka."
+    ],
+    [
+      "iPad v ležečem: dosegljivi so tudi najnižji načrti",
+      "Na iPadu v ležečem je bil konec začetne strani pod Safarijevimi vrsticami in koša najnižjega načrta ni bilo mogoče tapniti. Začetna stran zdaj vzame višino, ki je res vidna."
+    ]
+  ],
+  "1.187.0": [
+    [
+      "Prosti pladenj za dvig ven",
+      "Ko izdolbeš škatlo brez pregrad, je zdaj stikalo »Loose tray without dividers«. Po Hollow ob škatli leži ustrezen pladenj z dnom in lastno steno, manjši od notranjosti za zračnost. Višino pladnja lahko nastaviš.\n\nV škatli z robom za polico pladenj leži nanj, spodaj ostane prostor. Ko škatlo spremeniš, pladenj sledi."
+    ],
+    [
+      "Pladenj kot predal z gumbom",
+      "Pri škatli, odprti zgoraj in na eni strani, na primer spredaj, postane prosti pladenj predal: z lastno steno zapre odprto stran in se tam izvleče.\n\nZanj izberi okrogel gumb ali ročaj, velikosti od 8 do 40 mm. Oba se natisneta brez podpor."
+    ],
+    [
+      "Robovi za police pri škatli, odprti spredaj",
+      "Škatla z eno odprto stranjo namesto vrha ali z dvema nasprotnima stranema zdaj prav tako sprejme robove za police, kot knjižna omara ali hiša za punčke. Police se potisnejo vodoravno, zato vsak rob obdrži širino, in jih je lahko do 20."
+    ],
+    [
+      "Split: dibli v predogledu",
+      "Pri Split dibli, dibli iz filamenta in čepi zdaj ležijo skozi ravnino reza tudi kot prosojna telesa. Vidiš, kje sedijo in kako globoko gredo, tudi na tanki plošči.\n\nPri »Per cut face« na 0 njihovo število sledi velikosti rezne ploskve, zato lahko krajši rez dobi enega manj."
+    ],
+    [
+      "Shrani vpraša, preden prepiše spremenjeno datoteko",
+      "Če projektna datoteka leži v mapi, sinhronizirani z oblakom, lahko delaš naprej na drugem računalniku. Če je bila datoteka tam spremenjena, je Shrani ne prepiše več brez besed: sporočilo to pove in ostane, dokler ne odgovoriš. »Overwrite anyway« vseeno shrani, Export in nato Save as obdrži oboje. To velja za Chrome in Edge."
+    ],
+    [
+      "Vzorci lukenj, mostički za šablone in več: prej narejeno",
+      "Nekateri koraki dela so zdaj hitrejši, z enakimi rezultati. Gre za posamezna orodja, ne za layerling kot celoto:\n\n– Vzorec lukenj: približno 60-krat hitrejši, 969 lukenj v 0,01 namesto 0,5 sekunde, pri vsakem številu, ki ga spremeniš.\n– Mostički za šablone: 3-krat hitrejši za vrstico besedila (0,04 namesto 0,12 sekunde).\n– Rezalnik za piškote: pregrade 8-krat hitrejše (0,09 namesto 0,74 sekunde za fin obris).\n– Tekstura površine: Choose faces 3-krat hitrejše (0,26 namesto 0,8 sekunde pri 350.000 trikotnikih).\n– Mold: sprotno preverjanje po spremembi skoraj 3-krat hitrejše (0,65 namesto 1,8 sekunde pri 124.000 trikotnikih).\n\nMalo hitrejše so tudi vaze z reliefom, konektorji razdelitve, dviganje in polaganje velikih uvoženih teles ter barvanje."
+    ],
+    [
+      "Opis za vsak načrt",
+      "Meni kartice na začetni strani, odpre se tudi z desnim klikom, ima zdaj »Description«: nekaj vrstic o načrtu, na primer velikost, material, različica in ali je bil natisnjen.\n\nKartica z opisom ima majhno oznako pred datumom. Pokaži nanjo in besedilo se prikaže, ne da bi odprl načrt. Opis se hrani v datoteki .lyl in potuje v varnostne kopije, na strežnik in v kopije."
+    ],
+    [
+      "Telo prereži na dvoje s poljubno obliko",
+      "Cut out ima zdaj stikalo »Keep both pieces«. Manjši del je potem samo rezalna oblika: telo se na mestu razdeli na dva kosa, tistega z votlino in kos, ki je ležal znotraj rezalne oblike. Rezalna oblika odide.\n\nTako en klik iz trupa letala izreže odsek ali s škatle odreže pokrov. Pri zračnosti se poveča samo votlina; kos obdrži velikost."
+    ],
+    [
+      "Privzete oblike: barva za vsako obliko",
+      "Pod Settings → Shape defaults ima zdaj vsaka oblika polje Color. Določa barvo, s katero se začne nova oblika te vrste, z barvnimi predlogami, vrednostjo hex in gumbom nazaj na barvo aplikacije.\n\nTo je ista vrednost, ki jo že hrani »Save as default« v lastnostih oblike. Knjižnica oblik takoj pokaže obliko v tej barvi."
+    ],
+    [
+      "Zrcaljen stožec v STEP, zrcaljen 3MF in drugi popravki",
+      "– Izvoz STEP: stožec, zrcaljen od zgoraj navzdol, ne pride več obrnjen narobe.\n– Uvoz 3MF: del, postavljen zrcalno, ne pride več noter obrnjen.\n– Skupine iz starejših načrtov obdržijo barve svojih delov.\n– Besedilo z razmikom med črkami pokaže japonske in kitajske znake namesto »?«. V lastni pisavi imajo zdaj polno velikost.\n– Priloge: preimenovanje ene z zelo dolgim imenom datoteke ne zamrzne več zavihka.\n– Shranjevanje na strežnik: sprememba tik pred odhodom na začetno stran ni več izgubljena, predogledna slika pa je vedno pravega načrta.\n– Okroglo stojalo brez tankih črt na koncih, ploščata vzmet v premajhni škatli, reža in šestkotnik v krilatem ali zvezdastem gumbu vijaka."
+    ]
+  ],
+  "1.188.0": [
+    [
+      "Spremeni veliko lukenj naenkrat",
+      "Pri izbranih več delih iste vrste, kot so valji ali vijačne luknje, plošča z lastnostmi zdaj pokaže njihove velikosti. Vrednost tam gre vsakemu delu, vsak pa ostane, kjer stoji. Tako več lukenj M3 postane M4 v enem koraku.\n\nKjer se deli razlikujejo, polje pokaže »various«, »120%« pa poveča vsakega za njegov delež. Deli med seboj niso povezani."
+    ],
+    [
+      "Več ploskev naenkrat",
+      "Orodje Face zdaj deluje na več ravnih ploskvah telesa hkrati, na primer na vseh štirih stenah škatle: vsak klik doda ploskev ali jo vzame. Smer, odmik, polmer vogala in globina veljajo za vse, en Undo vrne vse.\n\nNovo tudi pri eni ploskvi: klik ob telesu orodja ne zapre več; uporabi Esc ali gumb za zaprtje."
+    ],
+    [
+      "Naključno razporejene luknje",
+      "Vzorec lukenj ima novo razporeditev, »Random«: nastavi število lukenj in najmanjšo razdaljo, layerling pa jih raztrese po ravni ploskvi ali okrogli steni. Pomisli na senčnik kot zvezdnato nebo, na zvočniško mrežo, ki je videti manj tehnična, ali na drenažne luknje na dnu lonca.\n\nIsti seme z istimi nastavitvami da spet iste luknje, kocka ob njem izbere novo razporeditev."
+    ],
+    [
+      "Tanjše ali širše vzdolž poti",
+      "Pri vlečenju vzdolž poti ima vrh skice novo polje »End size« v odstotkih: 30 se zoži, za rog ali kavelj, 150 se razširi kot lijak. Telo ostane natančno, zato zaobljitev, posnetje in izvoz STEP še vedno delujejo.\n\nPot mora biti odprta in ne sme mešati krivulj z ostrimi vogali.\n\nPoleg tega meniji na vrhu skice spet odzivajo na klik; ležali so za naslovno vrstico."
+    ],
+    [
+      "Bézierjeva krivulja med vlečenjem",
+      "Ko z orodjem Bézier povlečeš točko, skica zdaj med vlečenjem pokaže krivuljo kot polno črto, tako kot izgleda, ko spustiš. Prej je bila tanka črtkana črta, ki je bila na mreži težko vidna, predvsem pomanjšano."
+    ],
+    [
+      "Lastovičji rep z ravnimi konci",
+      "Razdelitev z lastovičjim repom ima novo stikalo »Chamfered ends«. Na začetku je vklopljeno. Če ga izklopiš, so konci jezička in ustje utora ravni, tako da se spoj konča poravnano, kot lastovičji rep v lesu."
+    ],
+    [
+      "Razdalja od izbrane ploskve",
+      "Po »Pick face« okno Split pokaže novo polje »From face«, ki se začne z 0. Vtipkaj -25 in ravnina leži 25 mm pod ploskvijo; položaj ravnine nad njim ohrani pravo višino. Tako rez na določeni razdalji od ploskve ne potrebuje računanja.\n\nPoložaj ravnine središčenega dela zdaj kaže 0,00 namesto vrednosti, kot je -0,00002."
+    ],
+    [
+      "Razdalja med vlečenjem ravnine",
+      "Ko povlečeš puščico ravnine, oznaka ob kazalcu pokaže, koliko si jo premaknil, na primer +12,50 mm. To deluje pri Split in pri Stretch."
+    ],
+    [
+      "Oblikovani opisi",
+      "Opis načrta se zdaj pokaže v lastnem okvirju ob kartici, ko miška miruje nad njo. Markdown deluje: krepko, seznami, povezave in naslovi. Vsaka vrstica ostane vrstica, dolga besedila se pomikajo, povezave pa lahko klikneš.\n\nNačrti na strežniku zdaj prav tako imajo opis."
+    ],
+    [
+      "Odprta stran: sporočilo pove zakaj",
+      "Škatla z odprto stranjo poleg vrha ne sprejme pokrova, ker njen rob ne teče okrog in okrog. Sporočilo zdaj to pove namesto »no opening at the top«.\n\nPove tudi, kje se naredi predal: prosti pladenj pod Hollow."
+    ],
+    [
+      "Menjava pokrova Gridfinity koša",
+      "Ko je imel Gridfinity koš ali pladenj pokrov z dodatnimi deli, na primer magneti, vogalnimi vijaki ali tečajem, je »Change lid« dodal drugi pokrov. Zdaj nadomesti obstoječega."
+    ],
+    [
+      "Zložljivi tečaji za ožja telesa",
+      "Zložljiv tečaj je velikost stožcev določal samo po višini: ročaj visok 8 mm je potreboval okoli 19,5 mm širine. Zdaj se stožci manjšajo, dokler tri členke ne gredo drug ob drugega, zato 8 mm višine potrebuje okoli 12 mm širine.\n\nKjer rez gre skozi dva dela drug ob drugem, na primer kavelj bonbonske palice ob njenem steblu, sporočilo zdaj poimenuje spoj in pove, kako ga odmakniti. Prej je pisalo »only 0.0 mm wide«."
+    ],
+    [
+      "Lastne pisave: črke obdržijo luknje",
+      "Pri pisavah, katerih poteze se v datoteki prekrivajo (na primer Bahnschrift in druge variabilne pisave), so črke, kot so A, B, O, a ali e, prišle zapolnjene. Zdaj imajo svoje luknje. Znak, ki se črke samo dotika (ą, ę), tudi ne manjka več.\n\nPisave, ki si jih dodal prej, se ob zagonu popravijo same; ni jih treba dodajati znova."
+    ],
+    [
+      "Posamezni koraki se odzivajo hitreje",
+      "Nekateri koraki dela so postali hitrejši, ne layerling kot celota:\n– Sledenje sliki z veliko vogali: 4- do 10-krat hitreje (slika zobnika v 0,09 namesto 0,5 sekunde)\n– Mold: premik ločnice ali meje nagiba je 2-krat hitrejši\n– Make exact: približno 1,5-krat hitreje\n– Vzorec lukenj: izbira ravne ploskve je pri velikih telesih približno 2-krat hitrejša\n– Tekstura površine »Bumps« na zelo velikih telesih: do 7-krat hitreje\n\nRezultati ostanejo enaki."
+    ],
+    [
+      "Popravljeno",
+      "– Slediljena slika, ki jo je bilo mogoče uvoziti, jo je zdaj mogoče tudi izvoziti (prej: »contains zero-area triangles«).\n– Nagnjen loft se ne udre več, ko spremeniš njegov odmik ali končno velikost.\n– Načrt iz datoteke ali varnostne kopije pride na strežnik z opisom, pogledi in meritvami.\n– Zapiranje zavihka takoj po spremembi zdaj povzroči vprašanje brskalnika.\n– Priloga z zelo veliko nedokončanimi povezavami ne blokira več strani.\n– Dvakratni hitri Ctrl+S ne javi več neuspešnega shranjevanja v datoteko.\n– Zelo tanek del ob debelejših se pri uvozu SVG ne izgubi več brez besed.\n– Gridfinity osnovna plošča z robovi sestavljanke ohrani velikost v natančnem telesu in v izvozu STEP.\n– Cut out z zračnostjo zdaj deluje tudi za besedilo skripte, v približno sekundi namesto da poteče čas."
+    ]
   ]
 }
