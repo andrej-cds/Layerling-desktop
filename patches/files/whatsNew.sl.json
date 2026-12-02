@@ -5578,5 +5578,101 @@
       "Popravljeno",
       "– Slediljena slika, ki jo je bilo mogoče uvoziti, jo je zdaj mogoče tudi izvoziti (prej: »contains zero-area triangles«).\n– Nagnjen loft se ne udre več, ko spremeniš njegov odmik ali končno velikost.\n– Načrt iz datoteke ali varnostne kopije pride na strežnik z opisom, pogledi in meritvami.\n– Zapiranje zavihka takoj po spremembi zdaj povzroči vprašanje brskalnika.\n– Priloga z zelo veliko nedokončanimi povezavami ne blokira več strani.\n– Dvakratni hitri Ctrl+S ne javi več neuspešnega shranjevanja v datoteko.\n– Zelo tanek del ob debelejših se pri uvozu SVG ne izgubi več brez besed.\n– Gridfinity osnovna plošča z robovi sestavljanke ohrani velikost v natančnem telesu in v izvozu STEP.\n– Cut out z zračnostjo zdaj deluje tudi za besedilo skripte, v približno sekundi namesto da poteče čas."
     ]
+  ],
+  "1.189.0": [
+    [
+      "Lastne mere na 2D risbi",
+      "Doslej je risba nosila samo celotno velikost vsakega pogleda in tabelo izvrtin. V izvoznem oknu pod 2D zdaj »Add dimensions…« odpre okno, kjer mere postaviš sam: klikni dva vogala ali središči izvrtin ali en raven rob, nato mesto za mersko črto. Klik na rob izvrtine da njen premer.\n\nMere ostanejo pri načrtu, tudi v datoteki .lyl, in se pokažejo v PDF in SVG."
+    ],
+    [
+      "Prostor za ostre vogale v luknji škatle",
+      "Tiskalnik zaobli notranje vogale pravokotne luknje, zato kvadraten čep ali vložek z ostrimi vogali ne gre noter. Škatla, nastavljena kot luknja, ima zdaj stikalo »Corner relief«: v vsak vogal naredi majhno okroglo luknjo, da imajo vogali prostor.\n\nPremer se začne pri 0,5 mm za šobo 0,4 mm in ostane enak, ko škatlo spremeniš po velikosti."
+    ],
+    [
+      "Solza kot oblika luknje",
+      "Luknje v stranici odtisa se na vrhu rade povesijo. Vzorec lukenj zdaj naredi tudi solze: okrogle luknje s konico zgoraj, ki se natisnejo brez podpor.\n\nKonica je zgoraj na pokončnih in nagnjenih ploskvah ter na okroglih stenah, ki stojijo pokonci."
+    ],
+    [
+      "Obnova novejših različic iz varnostne kopije",
+      "Če ima varnostna kopija novejšo različico načrta, ki je že tu, layerling zdaj vpraša: zamenjaj, obdrži obe ali pusti. Prej je bila preskočena. Tako je lažje usklajevati dva računalnika.\n\nPri zamenjavi se prejšnja različica ohrani pod Earlier versions."
+    ],
+    [
+      "Iskanje tudi po opisih",
+      "Iskanje na začetni strani zdaj pregleda tudi opise načrtov. Besede, kot so »podstavek, pijače, kava«, zapisane v opis, delujejo kot oznake: iskanje »kava« najde načrt, tudi v mapi na strežniku."
+    ],
+    [
+      "Razvrščanje po času nastanka načrta",
+      "Poleg »Recent« in »Name« začetna stran zdaj razvršča tudi po »Created«: načrti ostanejo v vrstnem redu, kot si jih naredil, najnovejši prvi, tudi ko katerega odpreš. Brskalnik si izbiro zapomni."
+    ],
+    [
+      "Kopiranje z Alt na vsaki puščici",
+      "Drži Alt, ko primeš rdečo ali zeleno puščico, in premakneš kopijo, oblika pa ostane na mestu, kot pri modri puščici. Pri modri puščici izvirnik zdaj zanesljivo ostane, kjer je bil, kopija pa pristane točno tam, kjer spustiš. Alt tudi ne odpira več menijske vrstice Firefoxa."
+    ],
+    [
+      "Izbrani gumbi so bolje vidni",
+      "V svetli temi je izbrana možnost zdaj izrazito močnejša oranžna namesto bledo rumene, na primer pri Hollow pod Open sides."
+    ],
+    [
+      "Vrstica pogleda na prvi pogled",
+      "Vodnik pokaže vse gumbe vrstice pogleda na levi v tabeli: z ikono, ki jo vidiš v urejevalniku, imenom, opisom delovanja in tipko. Gumb nad tabelo jo natisne na en list, da jo imaš ob računalniku, ali shrani kot PDF. Ctrl+K jo najde pod »view bar«."
+    ],
+    [
+      "Popravljeno",
+      "– V ravnem pogledu od spredaj, zadaj ali s strani ročaji za spreminjanje velikosti spremenijo stran, ki jo primeš: ročaji, ki bi vlekli proti kameri, so tam skriti, stranski ročaj pa sledi miški namesto da včasih ne naredi nič.\n– Iskalno polje na začetni strani izprazniš s križcem na koncu ali z Escape, iskanje brez zadetka pa pravi »Nothing found« namesto »No designs yet«.\n– Skicirna oblika, ki je ni mogoče zgraditi v telo (na primer ker se črte križajo), zdaj to pove, namesto da bi rekla, da je ni bilo mogoče zavrteti. Sporočilo navede tudi običajni vzrok in kaj storiti."
+    ],
+    [
+      "Uvoz, izvoz in jedro CAD",
+      "– Datoteke 3MF v palcih, centimetrih ali metrih (Fusion 360, Blender) pridejo noter v svoji velikosti namesto 25,4-krat, 10-krat ali 1000-krat premajhne. Shranjeni načrti se odprejo nespremenjeni.\n– Izvoz STEP: luknje v razširjenih, nagnjenih in zasukanih telesih ter v zloženih tečajih so v datoteki manjkale. Uvožena telesa STEP in tečaji zdaj režejo tudi kot luknje.\n– STL, 3MF, OBJ in ocena teže: prosta luknja do konca prereže navadno skupino prekrivajočih se delov (prej je od 1000 mm³ luknje ostalo 999).\n– Cut out z zračnostjo: zožena, zasukana in nagnjena besedila ter besedila z luknjo za obesek spet dobijo zračnost vse naokrog.\n– Split: oznaka ob ročaju šteje kot polje Position pri rezu čez Y. Več cevi ali obročev: debelino stene lahko nastaviš za vse naenkrat.\n– Kratki nazobčani deli in deli z velikim posnetjem so zgrajeni kot natančna telesa CAD. Jedro CAD je novo (occt-wasm 5.22.4)."
+    ],
+    [
+      "Bézierjeva krivulja se upogiba med vlečenjem",
+      "Ko z orodjem Bézier povlečeš točko, se črta do prejšnje točke zdaj takoj upogne, tudi kadar je bila ta točka samo kliknjena. Prej je ostala ravna in se je upognila šele, ko si spustil."
+    ],
+    [
+      "Poravnan tečaj z notranjostjo, ki ostane prosta",
+      "V tanki steni je poravnan tečaj segal nekoliko v škatlo. Z »Wall as deep as the hinge« se ta stena zgosti navznoter do globine tečaja, od dna do roba, vključno z zaobljenimi notranjimi vogali.\n\nNič od tečaja torej ne visi v notranjost."
+    ]
+  ],
+  "1.190.0": [
+    [
+      "Priljubljene: tvoja orodja na enem mestu",
+      "Z desnim klikom na gumb traku ali obliko v knjižnici izberi »Add to favourites«. Priljubljene stojijo kot svoja skupina ob File, z orodji iz vseh skupin.\n\nSkupino povleci za ime v pogled in lebdi tam kot vrstica: zložiš jo, premakneš in z ročajem spodaj desno raztegneš iz enega stolpca v eno vrstico. Spusti jo nad trak in se vrne vanj. Vrstni red in zvezdice so tudi pod Settings > Ribbon."
+    ],
+    [
+      "Kocka pogleda se ne vrti več naokrog",
+      "Ko si pogled obrnil čez 180 stopinj, se je kocka pogleda v hipu enkrat zavrtela naokrog, preden se je umirila. Zdaj se preprosto vrti skupaj s pogledom."
+    ],
+    [
+      "Take as zero tudi za skupine",
+      "Skupina, ki si jo položil z Lay flat on face, je obdržala nagnjen okvir in vrtenje okrog navpične osi plošče je bilo težko. Take as zero na kartici Rotation je bil samo za mreže.\n\nZdaj ima gumb tudi navadna skupina: ponovno se združi, kjer stoji. Njeni deli obdržijo svoje mere, nič se ne premakne, njen okvir in ročaji pa se spet poravnajo s ploščo."
+    ],
+    [
+      "Os vrtenja točno na sredini luknje",
+      "Set rotation pivot je vzel samo sredino ravne ploskve, zato je vrtenje dela okrog osi luknje zahtevalo, da to točko najdeš sam.\n\nZdaj samo klikni steno okrogle luknje ali zunanjost čepa: os vrtenja leži točno na njeni osi."
+    ],
+    [
+      "Sporočilo, ko je layerling pripravljen za delo brez povezave",
+      "Ob prvem obisku layerling v ozadju shrani svojo kopijo za delo brez povezave, približno 100 MB. Ko je končana, kartica spodaj desno pove: »layerling now also works offline«.\n\nPrej ni bilo mogoče vedeti, kdaj je to opravljeno. Kdor se je odklopil prezgodaj, je ob naslednjem zagonu dobil samo brskalnikovo stran, ki zahteva internet."
+    ],
+    [
+      "Bézierjeva krivulja: predogled naslednjega odseka",
+      "Ko povlečeš Bézierjevo točko, črtkana črta do kazalca zdaj pokaže krivuljo, ki bi jo narisal klik, kot v Tinkercadu. Prej je bila ravna in se je krivulja pokazala šele po kliku.\n\nTočke, ki jih samo klikneš, se zdaj tudi obnašajo kot v Tinkercadu: ne vlečejo krivulje. Prvi odsek se začne brez majhnega zloma, med dvema kliknjenima točkama pa ostane črta ravna. Že narisane skice ostanejo, kot so."
+    ],
+    [
+      "Konkavna zaobljitev tudi na ukrivljenih robovih",
+      "»Concave (scoop out)« pri zaobljitvi zdaj izreže svoj četrtkrožni utor tudi iz ukrivljenih robov, na primer roba luknje, valja ali reže. Izbrani robovi, ki se srečajo, se izdolbejo naenkrat.\n\nČe je utor prevelik za zavoj, to pove sporočilo. Prej je delovalo samo na ravnih robovih."
+    ],
+    [
+      "Poševno posnetje je povsod enako",
+      "Posnetje pod kotom, drugačnim od 45°, zdaj meri vsak izbrani rob od iste ploskve: vrh za zgornje robove, ploščo za spodnje robove. Prej se je na dveh straneh škatle nagibalo: posnetje 60° okrog vrha je bilo tam globoko 3,5 namesto 2 mm.\n\nKonkavna zaobljitev okrog roba žepa ali v notranjem kotu črke L tudi ne pušča več bloka, ki bi stal v kotu."
+    ],
+    [
+      "Škatla in pokrov pristaneta na sredini plošče",
+      "Make lid je pokrov prej položil ob škatlo. Pri škatli ob robu je pokrov pristal čez ploščo.\n\nZdaj se škatla, pokrov in vsi prosti deli, kot sta čep tečaja in sponki, skupaj premaknejo na sredino plošče. Pokrov s tečajem zadaj ali spredaj leži obrnjen tako, da je njegov tečaj na isti strani kot pri škatli. Če želiš škatlo pustiti, kjer je, odkljukaj »Move box and lid to the middle of the plate« na plošči Lid."
+    ],
+    [
+      "Popravljeno",
+      "• Telo STEP obdrži barvo iz svoje datoteke namesto da vedno pride v barvi uvoza.\n• Okrogli deli ostanejo okrogli ne glede na spreminjanje velikosti: nazobčan del ali zobnik za ročaj, zožen valj s Size alike ali vtipkano velikostjo. Ležeč valj v izboru z drugimi raste vzdolž, vtipkana širina in višina za izbor pa se ne razveljavljata več.\n• V skici druga krivulja v isti točki ne upogne več prve, okvir in Align pa vidita, kako daleč krivulje štrlijo.\n• Zaobljena škatla z zelo velikimi zaobljenimi konci se ne obrne več narobe, ploščati križni nazobčani deli s posnetji pa obdržijo polni premer.\n• Offset sideways deluje na plošči z luknjo ali ločenimi stebri, skupine z zožitvijo, cevmi ali luknjami pa se ob rezanju, razdelitvi ali raztegu ne sestavijo več narobe.\n• Align to the plate, kliki in Arrange on plates delujejo na vsaki gradbeni plošči; zaklenjeni deli ostanejo pri razporejanju na mestu.\n• PDF risbe zapiše japonske, kitajske in korejske znake namesto vprašajev.\n• Na začetni strani se meni kartice na dnu okna odpre navzgor, zato Delete ni več pod opravilno vrstico."
+    ]
   ]
 }

@@ -52,9 +52,9 @@ export const edits = [
     name: "Izvoz STEP: navadna skupina se združi v eno telo z imenom skupine (rob za Chamfer v Fusionu)",
     file: "apps/web/src/lib/stepExport.ts",
     marker: "CDS: group fused",
-    find: "      const inner = await buildScope(brep, restoreGroupedChildren(shape).filter((child) => !child.hidden), skipped, budget);\n      // A group shown in one colour gives it to all its parts, as the editor draws it; with Multicolor they keep their own (#1305).\n      parts.push(...(groupShowsPartColors(shape) ? inner : inner.map((part) => ({ ...part, color: shape.color }))));\n      continue;",
+    find: "      const inner = await buildScope(brep, restoreGroupedChildren(shape).filter((child) => !child.hidden), skipped, budget, true);\n      // A group shown in one colour gives it to all its parts, as the editor draws it; with Multicolor they keep their own (#1305).\n      parts.push(...inner.map((part) => ({ ...part, ...(groupShowsPartColors(shape) ? {} : { color: shape.color }), bundle })));\n      continue;",
     replace: `      // CDS: group fused - the group is one body in the editor, so it is one body in the file too.
-      const inner = await buildScope(brep, restoreGroupedChildren(shape).filter((child) => !child.hidden), skipped, budget);
+      const inner = await buildScope(brep, restoreGroupedChildren(shape).filter((child) => !child.hidden), skipped, budget, true);
       if (inner.length > 1) {
         const fused = brep.fuseAll(inner.map((part) => part.solid) as Parameters<Brep["fuseAll"]>[0]);
         if (fused.ok) {
@@ -62,13 +62,13 @@ export const edits = [
             min: [0, 1, 2].map((i) => Math.min(...inner.map((part) => part.box.min[i]))) as Aabb["min"],
             max: [0, 1, 2].map((i) => Math.max(...inner.map((part) => part.box.max[i]))) as Aabb["max"],
           };
-          parts.push({ solid: fused.value as BrepSolid, box, name: shape.name, kind: inner[0].kind, color: groupShowsPartColors(shape) ? inner[0].color : shape.color });
+          parts.push({ solid: fused.value as BrepSolid, box, name: shape.name, kind: inner[0].kind, color: groupShowsPartColors(shape) ? inner[0].color : shape.color, bundle });
           continue;
         }
         skipped.push({ name: shape.name, kind: shape.kind, reason: "the group's parts could not be fused; exported separately", code: "failed" });
       }
       // A group shown in one colour gives it to all its parts, as the editor draws it; with Multicolor they keep their own (#1305).
-      parts.push(...(groupShowsPartColors(shape) ? inner : inner.map((part) => ({ ...part, color: shape.color }))));
+      parts.push(...inner.map((part) => ({ ...part, ...(groupShowsPartColors(shape) ? {} : { color: shape.color }), bundle })));
       continue;`,
   },
   {
@@ -103,9 +103,9 @@ export const edits = [
     name: "Nadzorna plošča: uvoz mostu",
     file: "apps/web/src/app/page.tsx",
     marker: 'from "@/lib/desktopBridge"',
-    find: 'zipHoldsDesigns } from "@/lib/projectBackup";',
+    find: ' } from "@/lib/projectBackup";',
     replace:
-      'zipHoldsDesigns } from "@/lib/projectBackup";\nimport { useDesktopBridge } from "@/lib/desktopBridge";',
+      ' } from "@/lib/projectBackup";\nimport { useDesktopBridge } from "@/lib/desktopBridge";',
   },
   {
     name: "Nadzorna plošča: kavelj mostu",
