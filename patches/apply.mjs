@@ -214,10 +214,10 @@ export const edits = [
   {
     name: "Podmapa: storitveni delavec (brez povezave) se registrira v podmapi",
     stage: "podmapa",
-    file: "apps/web/src/components/ServiceWorkerRegistration.tsx",
+    file: "apps/web/src/lib/offlineReady.ts",
     marker: "NEXT_PUBLIC_LAYERLING_BASE",
-    find: 'navigator.serviceWorker.register("/sw.js", { scope: "/" })',
-    replace: 'navigator.serviceWorker.register(`${process.env.NEXT_PUBLIC_LAYERLING_BASE ?? ""}/sw.js`, { scope: `${process.env.NEXT_PUBLIC_LAYERLING_BASE ?? ""}/` })',
+    find: 'await container.register("/sw.js", { scope: "/" });',
+    replace: 'await container.register(`${process.env.NEXT_PUBLIC_LAYERLING_BASE ?? ""}/sw.js`, { scope: `${process.env.NEXT_PUBLIC_LAYERLING_BASE ?? ""}/` });',
   },
   {
     name: "Podmapa: obvestilo o novi različici bere version.json iz podmape",
@@ -382,10 +382,10 @@ export const edits = [
   {
     name: "Podmapa: URL ostane v podmapi (3)",
     stage: "podmapa",
-    file: "apps/web/src/app/page.tsx",
-    marker: "`${window.location.pathname}?editor=1`",
-    find: "      const nextUrl = projectId ? `/?editor=1&project=${encodeURIComponent(projectId)}` : \"/?editor=1\";",
-    replace: "      const nextUrl = projectId ? `${window.location.pathname}?editor=1&project=${encodeURIComponent(projectId)}` : `${window.location.pathname}?editor=1`;",
+    file: "apps/web/src/lib/editorAddress.ts",
+    marker: "CDS: subfolder address",
+    find: "  const own = projectId ? `editor=1&project=${encodeURIComponent(projectId)}` : \"editor=1\";\n  if (keepFrom === undefined) return `/?${own}`;\n  const rest = new URLSearchParams(keepFrom);\n  rest.delete(\"editor\");\n  rest.delete(\"project\");\n  const kept = rest.toString();\n  return kept ? `/?${own}&${kept}` : `/?${own}`;",
+    replace: "  // CDS: subfolder address - the address stays in the subfolder the page is served from.\n  const base = typeof window === \"undefined\" ? \"/\" : window.location.pathname;\n  const own = projectId ? `editor=1&project=${encodeURIComponent(projectId)}` : \"editor=1\";\n  if (keepFrom === undefined) return `${base}?${own}`;\n  const rest = new URLSearchParams(keepFrom);\n  rest.delete(\"editor\");\n  rest.delete(\"project\");\n  const kept = rest.toString();\n  return kept ? `${base}?${own}&${kept}` : `${base}?${own}`;",
   },
   {
     name: "Podmapa: URL ostane v podmapi (4)",
