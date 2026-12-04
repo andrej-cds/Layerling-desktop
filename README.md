@@ -80,7 +80,7 @@ LayerLab by CDS is free. If it saved you time, a coffee is very welcome and supp
 [![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsors-c8a96e?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/andrej-cds)
 [![PayPal](https://img.shields.io/badge/PayPal-donate-c8a96e?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate?business=info%40cassettedeck-service.com&currency_code=EUR&item_name=Support+CDS+LayerLab)
 
-Other ways to help: star the repository, share the program and report bugs and ideas ([issues](https://github.com/andrej-cds/Layerling-desktop/issues)).
+Other ways to help: star the repository, share the program and report bugs and ideas ([issues](https://github.com/andrej-cds/LayerLab/issues)).
 
 
 SLOVENSKA VERZIJA:
@@ -89,7 +89,7 @@ SLOVENSKA VERZIJA:
 
 <img src="patches/files/assets/layerling/layerling-logo.svg" alt="LayerLab by CDS" width="96" align="right">
 
-![GitHub Downloads](https://img.shields.io/github/downloads/andrej-cds/Layerling-desktop/total)
+![GitHub Downloads](https://img.shields.io/github/downloads/andrej-cds/LayerLab/total)
 
 Samostojen program za **Windows** in **macOS** okrog 3D-CAD programa [Layerling](https://github.com/henmedia/layerling).
 Namesti se kot običajen program, deluje brez brskalnika in brez interneta, vaši projekti pa so navadne datoteke `.lyl` na disku.
@@ -202,8 +202,8 @@ upstream.json  pripeta različica originalnega programa
 `patches/apply.mjs` se veže na besedilna sidra, ne na številke vrstic. Če jih proizvajalec spremeni, skripta glasno odpove in pove, katero datoteko je treba pogledati (sporočilo *"sidro … najdeno 0-krat"*). Takrat popravek v `apply.mjs` uskladite z novo kodo; popravki so le štirje.
 
 ### Prva namestitev na GitHub
-1. Na github.com/andrej-cds ustvarite **javen** repozitorij z imenom `layerling-desktop` (javen je potreben za samodejne posodobitve in za AGPL).
-2. V mapi projekta: `git init`, `git add .`, `git commit -m "Prvi vnos"`, `git branch -M main`, `git remote add origin https://github.com/andrej-cds/layerling-desktop.git`, `git push -u origin main`
+1. Na github.com/andrej-cds ustvarite **javen** repozitorij z imenom `LayerLab` (javen je potreben za samodejne posodobitve in za AGPL).
+2. V mapi projekta: `git init`, `git add .`, `git commit -m "Prvi vnos"`, `git branch -M main`, `git remote add origin https://github.com/andrej-cds/LayerLab.git`, `git push -u origin main`
 3. Na GitHubu: *Settings → Actions → General → Workflow permissions → Read and write permissions → Save*.
 4. `git tag v1.0.0`, `git push origin v1.0.0`
 
@@ -221,7 +221,7 @@ LayerLab by CDS je brezplačen. Če ti je prihranil čas, je kavica zelo dobrodo
 [![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsors-c8a96e?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/andrej-cds)
 [![PayPal](https://img.shields.io/badge/PayPal-doniraj-c8a96e?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate?business=info%40cassettedeck-service.com&currency_code=EUR&item_name=Support+CDS+LayerLab)
 
-Še kako drugače lahko pomagaš: daj repozitoriju zvezdico, deli program naprej ter javi napake in ideje ([issues](https://github.com/andrej-cds/Layerling-desktop/issues)).
+Še kako drugače lahko pomagaš: daj repozitoriju zvezdico, deli program naprej ter javi napake in ideje ([issues](https://github.com/andrej-cds/LayerLab/issues)).
 
 ## Licenca
 GNU AGPL v3, kot originalni program. Glejte `LICENSE` in `NOTICE.md`.

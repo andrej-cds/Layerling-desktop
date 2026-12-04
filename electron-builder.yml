@@ -22,7 +22,7 @@ fileAssociations:
 publish:
   provider: github
   owner: andrej-cds
-  repo: layerling-desktop
+  repo: LayerLab
   releaseType: release
 win:
   icon: build/icon.png

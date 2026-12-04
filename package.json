@@ -26,6 +26,6 @@
     "electron-builder": "^26.15.3",
     "playwright-core": "^1.64.0"
   },
-  "repository": "github:andrej-cds/layerling-desktop",
-  "homepage": "https://github.com/andrej-cds/layerling-desktop"
+  "repository": "github:andrej-cds/LayerLab",
+  "homepage": "https://github.com/andrej-cds/LayerLab"
 }

@@ -23,7 +23,7 @@ const { createSystemFonts } = require("./systemfonts");
 
 const WINDOW_TITLE = "LayerLab by CDS - Free 3D CAD for 3D printing";
 const windowTitle = () => `${WINDOW_TITLE} - Desktop ${app.getVersion()}`;
-const REPO = (process.env.LAYERLING_DESKTOP_REPO || "andrej-cds/layerling-desktop");
+const REPO = (process.env.LAYERLING_DESKTOP_REPO || "andrej-cds/LayerLab");
 const SOURCE_URL = `https://github.com/${REPO}`;
 const UPSTREAM_DOCS_URL = "https://github.com/henmedia/layerling#readme";
 const MAX_OPEN_BYTES = 600 * 1024 * 1024;

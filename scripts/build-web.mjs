@@ -10,7 +10,7 @@ import { capture, hasUpstream, ourVersion, projectRoot, readUpstreamPin, run, up
 import { syncUpstream } from "./sync-upstream.mjs";
 
 const args = new Set(process.argv.slice(2));
-const sourceUrl = process.env.NEXT_PUBLIC_SOURCE_CODE_URL || `https://github.com/${process.env.LAYERLING_DESKTOP_REPO || "andrej-cds/layerling-desktop"}`;
+const sourceUrl = process.env.NEXT_PUBLIC_SOURCE_CODE_URL || `https://github.com/${process.env.LAYERLING_DESKTOP_REPO || "andrej-cds/LayerLab"}`;
 
 // Obstoječa mapa upstream/ se uporabi samo, če je pripeta na isto različico kot upstream.json.
 function upstreamMatchesPin() {

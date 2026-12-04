@@ -20,4 +20,4 @@ Originalna koda se NE hrani v tem repozitoriju. Ob gradnji se prenese točno dol
 ## Izvorna koda
 
 Popolna izvorna koda tega programa (lupina + popravki + natančna pripeta različica originalnega programa)
-je na https://github.com/andrej-cds/layerling-desktop. V programu je povezava v meniju Pomoč → Izvorna koda.
+je na https://github.com/andrej-cds/LayerLab. V programu je povezava v meniju Pomoč → Izvorna koda.

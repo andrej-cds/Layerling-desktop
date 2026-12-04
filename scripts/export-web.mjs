@@ -33,7 +33,7 @@ if (!existsSync(join(upstreamDir, "node_modules"))) run("npm", ["ci", "--no-audi
 // Isti koraki kot `npm run export` v originalu, brez preverjanja "/_next/" korena, ki za podmapo ne more držati.
 const env = {
   NEXT_TELEMETRY_DISABLED: "1",
-  NEXT_PUBLIC_SOURCE_CODE_URL: process.env.NEXT_PUBLIC_SOURCE_CODE_URL || `https://github.com/${process.env.LAYERLING_DESKTOP_REPO || "andrej-cds/layerling-desktop"}`,
+  NEXT_PUBLIC_SOURCE_CODE_URL: process.env.NEXT_PUBLIC_SOURCE_CODE_URL || `https://github.com/${process.env.LAYERLING_DESKTOP_REPO || "andrej-cds/LayerLab"}`,
   NEXT_PUBLIC_CDS_VERSION: ourVersion(),
   ...(base ? { LAYERLING_BASE_PATH: base, NEXT_PUBLIC_LAYERLING_BASE: base } : {}) };
 const nextBin = join(upstreamDir, "node_modules", "next", "dist", "bin", "next");
